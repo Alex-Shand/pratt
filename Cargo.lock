@@ -382,7 +382,7 @@ dependencies = [
 [[package]]
 name = "span"
 version = "0.1.0"
-source = "git+https://github.com/Alex-Shand/span.git#a22ad165a4c8f3eb0b64bd27ed8088c9f910f67a"
+source = "git+https://github.com/Alex-Shand/span.git#226899a3933cc75a1d399b6e82156364dc3618f2"
 dependencies = [
  "itertools",
  "owned_chars",
